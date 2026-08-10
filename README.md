@@ -12,3 +12,4 @@ Md. Nahidul Islam          -      242-115-279 -  PhPAdmin
 Nahida Islam Shormi        -      242-115-287 -  SQL
 
 ##Objective
+SkillSwap is a peer-to-peer student platform designed to make learning collaborative and accessible. It connects students so they can teach each other their unique strengths and trade knowledge directly. Through interactive verification tests, users earn skill badges to prove their expertise to potential swap partners. Admins can monitor system metrics, test scores, and account requests to keep the community safe and active.
